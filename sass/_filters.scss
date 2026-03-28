@@ -1,0 +1,31 @@
+@use './abstracts/mixins' as *;
+@use './abstracts/variables' as *;
+
+
+
+
+.filters {
+  display: flex;
+  gap: $space-3;
+  margin-bottom: $space-5;
+}
+
+.filter-btn {
+  padding: $space-2 $space-4;
+  border-radius: $radius-md;
+  background: $color-surface;
+  color: $color-text;
+  font-size: 14px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.filter-btn.active {
+  background: $color-text;
+  color: #000;
+}
+.filter-btn:hover{
+  background: $color-text;
+  color: #000;
+}

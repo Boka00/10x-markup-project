@@ -1,0 +1,53 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+
+aside{
+  height: 100%;
+  position: fixed;
+  z-index: 1;
+  overflow: hidden;
+}
+.sidebar {
+  background: #000;
+  
+}
+
+.sidebar-nav ul {
+  list-style: none;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-2;
+  border-radius: $radius-sm;
+  font-size: 14px;
+  color: $color-muted;
+  cursor: pointer;
+}
+
+.sidebar-item:hover {
+  color: $color-text;
+}
+
+.sidebar-item.active {
+  background: $color-surface;
+  color: $color-text;
+  font-weight: 600;
+}
+
+/* Desktop */
+@media (min-width: 1200px) {
+  .sidebar {
+    height: 100vh;
+    position: sticky;
+    top: 0;
+  }
+}
+@media (max-width: 1200px) {
+  .sidebar {
+    display: none;
+  }
+}

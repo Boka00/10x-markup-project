@@ -1,0 +1,89 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+
+
+
+.header {
+  height: $header-height;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-nav {
+  @include flex-between;
+  
+  ul{
+    @include flex-between;
+
+  }
+  li{
+    @include flex-between;
+  
+  }
+  a{
+    @include flex-between;
+  }
+  
+}
+
+.header-link {
+  font-size: 14px;
+  color: $color-muted;
+  cursor: pointer;
+  padding: 20px 50px;
+}
+
+.header-link.active {
+  color: $color-text;
+  font-weight: 700;
+}
+
+.header-actions {
+  display: flex;
+  gap: $space-4;
+  @include flex-between;
+  
+  ul{
+    @include flex-between;
+    padding: 50px 50px;
+    gap: 10px;
+  }
+  li{
+    @include flex-between;
+    gap: 10px;
+  }
+  a{
+    @include flex-between;
+  }
+}
+form{
+  display: flex;
+  padding: 6px;
+  margin-right: 16px;
+  background: transparent;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+}
+
+input[type=text] {
+  padding: 8px;
+  font-size: 14px;
+  width: 80vw;
+  background: rgba(32, 32, 32, 0.5);;
+  color: $color-text;
+  border: 1px solid rgba(32, 32, 32, 0.5);
+  border-radius: $radius-md;
+  
+}
+input[type=text]:hover{
+  background-color: transparent;
+  color: $color-text;
+}
+input:focus {
+  outline: none;
+}
+

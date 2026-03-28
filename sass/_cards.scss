@@ -1,0 +1,118 @@
+@use './abstracts/mixins' as *;
+@use './abstracts/variables' as *;
+
+
+.cards-row {
+  display: flex;
+  gap: $space-4;
+  overflow-x: auto;
+  padding-bottom: 50px;
+}
+
+.card {
+  width: 180px;
+  background: $color-surface;
+  border-radius: $radius-sm;
+  transition: 0.2s;
+  cursor: pointer;
+  padding-bottom: 50px;
+}
+.artists .card img{
+  width: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+.artists .card{
+  background-color: transparent;
+}
+
+.card:hover {
+  background: transparent;
+}
+
+
+
+.card-title {
+  margin-top: $space-3;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.card-subtitle {
+  font-size: 12px;
+  color: $color-muted;
+}
+
+.main-content {
+  padding-bottom: 90px;
+}
+
+.main-content .player {
+  width: 80vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: #181818;
+  border-top: 2px solid #333;
+  border-radius: $radius-md;
+  position: fixed;
+  padding: 10px;
+  margin: 10px;
+  bottom: 0;
+}
+
+/* LEFT CONTROLS */
+.left button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+/* CENTER */
+
+
+.center span {
+  font-size: 12px;
+  margin: 0 8px;
+  color: #aaa;
+}
+
+#progress {
+  flex: 1;
+  appearance: none;
+  height: 4px;
+  background: #555;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+
+/* RIGHT */
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.cover {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.track-info .title {
+  font-size: 14px;
+}
+
+.track-info .artist {
+  font-size: 12px;
+  color: #aaa;
+}
+
+@media (max-width: 768px) {
+  .main-content .player{
+    display: none;
+  }
+}

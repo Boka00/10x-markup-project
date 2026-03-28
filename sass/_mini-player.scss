@@ -1,0 +1,65 @@
+
+
+.mini-player {
+  position: fixed;
+  bottom: 70px; /* sits above mobile nav */
+  left: 0;
+  width: 100%;
+
+  background: #2a2a2a;
+  border-radius: 12px;
+  margin: 0 8px;
+  padding: 8px 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  z-index: 999;
+}
+
+/* LEFT SIDE */
+.mini-player-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mini-player-left img {
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+.mini-player-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.mini-player-artist {
+  font-size: 11px;
+  color: #b3b3b3;
+}
+
+/* RIGHT SIDE */
+.mini-player-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mini-player-right button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* HIDE ON DESKTOP */
+@media (min-width: 768px) {
+  .mini-player {
+    display: none;
+  }
+}

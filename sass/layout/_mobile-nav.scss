@@ -1,0 +1,49 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+/* =====================
+  MOBILE NAV BAR
+===================== */
+
+.mobile-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  height: 70px;
+  background-image: linear-gradient(to bottom, rgba(16, 16, 16, 0.80), #1c1c1c);
+  border-top: 1px solid #2a2a2a;
+
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  z-index: 1000;
+}
+
+.mobile-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  font-size: 11px;
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.mobile-nav-item .icon {
+  font-size: 18px;
+}
+
+.mobile-nav-item.active {
+  color: #fff;
+}
+
+/* DESKTOP: HIDE MOBILE NAV */
+@media (min-width: 768px) {
+  .mobile-nav {
+    display: none;
+  }
+}

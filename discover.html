@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spotify Clone</title>
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+<div class="app">
+  <!-- =====================
+        SIDEBAR
+  ===================== -->
+  <aside class="sidebar">
+    <nav class="sidebar-nav">
+      <ul>
+
+
+    <li class="sidebar-item active">
+      <img src="./assets/BigLogos/Name=Library, Filled=No.png" alt="library">
+      <span>My Library</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Pin, Filled=No.png" alt="pins">
+      <span>Pins</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Playlist, Filled=No.png" alt="playlist">
+      <span>Playlists</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Like, Filled=No.png" alt="like">
+      <span>Liked Songs</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Save, Filled=No.png" alt="save">
+      <span>Saves</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Album, Filled=No.png" alt="album">
+      <span>Albums</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Folder, Filled=No.png" alt="folder">
+      <span>Folders</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Podcast, Filled=No.png" alt="podcast">
+      <span>Podcasts</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Audiobook, Filled=No.png" alt="audiobook">
+      <span>Audiobooks</span>
+    </li>
+
+    <li class="sidebar-item">
+      <img src="./assets/BigLogos/Name=Artist, Filled=No.png" alt="artists">
+      <span>Artists</span>
+    </li>
+
+  </ul>
+  
+</nav>
+
+
+  </aside>
+
+  <!-- =====================
+        MAIN WRAPPER
+  ===================== -->
+
+  <div class="main-wrapper">
+
+
+<!-- =====================
+      HEADER
+===================== -->
+<header class="header">
+
+  <!-- LEFT NAV -->
+  <nav class="header-nav">
+    <ul>
+      <li>
+        <a href="index.html" class="header-link ">
+          <img src="./assets/BigLogos/Name=Home, Filled=No.png" alt="">
+          Home
+        </a>
+      </li>
+      <li>
+        <a href="discover.html" class="header-link active">
+          <img src="./assets/BigLogos/Name=Discover, Filled=Yes.png" alt="">
+          Discover
+        </a>
+      </li>
+      <li>
+        <a href="search.html" class="header-link">
+          <img src="./assets/BigLogos/Name=Search, Filled=No.png" alt="">
+          <span>Search</span>
+        </a>
+      </li>
+    </ul>
+     
+  </nav>
+
+  <!-- RIGHT ACTIONS -->
+  <div class="header-actions">
+    <ul>
+      <li>
+        <a href="">
+          <img src="./assets/BigLogos/Name=News, Filled=No.png" alt="">
+        </a>
+      </li>
+      <li>
+        <a href="">
+          <img src="./assets/BigLogos/Name=Private, Filled=No.png" alt="">
+        </a>
+      </li>
+      <li>
+        <a href="">
+          <img src="./assets/BigLogos/Name=Friends, Filled=No.png" alt="">
+        </a>
+      </li>
+      <li>
+        <a href="">
+          <img src="./assets/BigLogos/Name=Settings, Filled=No.png" alt="">
+        </a>
+      </li>
+      <li>
+        <a href="">
+          <img src="./assets/images/spirite.png" alt="">
+        </a>
+      </li>
+    </ul>
+  </div>
+
+</header>
+
+
+<!-- =====================
+      MAIN CONTENT
+===================== -->
+<main class="main-content">
+
+  <!-- =====================
+        FILTER CHIPS
+  ===================== -->
+  <div class="filters">
+    <a class="filter-btn active" href="#Madeforyou">All</a>
+    <a class="filter-btn" href="#music">Music</a>
+    <a class="filter-btn" href="#podcasts">Podcasts</a>
+    <a class="filter-btn" href="#Audiobook">Audiobooks</a>
+  </div>
+
+
+  <!-- =====================
+        MADE FOR YOU
+  ===================== -->
+  <section class="section-made-for-you">
+
+    <h2 class="section-title">Made For You</h2>
+
+    <div class="cards-row" id="Madeforyou">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/Frame 8.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/Frame 8 (1).png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card">
+        <img src="./assets/images/Frame 8 (2).png" alt="playlist"/>
+        <p class="card-title">Daily Mix 4</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card">
+        <img src="./assets/images/422471f475ef583cf2ffee7fa9f04e91a0d2a96d.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 5</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="card">
+        <img src="./assets/images/6913d6f8d8e401aa1eb1d344e56a626c5c7df72f.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 6</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 7 -->
+      <div class="card">
+        <img src="./assets/images/e8a3828607b50b5c746cc599538b7f3c98145865.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 7</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 8 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 8</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">Your top mixes</h2>
+
+    <div class="cards-row" id="music">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/07dfa671eff78d77b0a3b70a3dae05e136d87038.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/e8a3828607b50b5c746cc599538b7f3c98145865.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 4 -->
+      <div class="card">
+        <img src="./assets/images/Frame 8 (2).png" alt="playlist"/>
+        <p class="card-title">Daily Mix 4</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 5 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 5</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 6 -->
+      <div class="card">
+        <img src="./assets/images/6913d6f8d8e401aa1eb1d344e56a626c5c7df72f.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 6</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+
+    </div>
+
+    <h2>Your favorite artists</h2>
+
+    <div class="cards-row artists">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/09d9d7501a4ec364310001cb9b67ba1ebf310709.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+    </div>
+
+    <h2>Albums for you</h2>
+
+    <div class="cards-row">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/07dfa671eff78d77b0a3b70a3dae05e136d87038.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+    </div>
+
+    <h2>Audiobooks for you</h2>
+
+    <div class="cards-row" id="Audiobook">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+    </div>
+
+    <h2>Podcasts for you</h2>
+
+    <div class="cards-row" id="podcasts">
+
+      <!-- CARD 1 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 1</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 2</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card">
+        <img src="./assets/images/cover_pank.png" alt="playlist"/>
+        <p class="card-title">Daily Mix 3</p>
+        <p class="card-subtitle">Artist • Genre</p>
+      </div>
+
+    </div>
+
+  </section>
+<div class="player">
+  <!-- LEFT -->
+  <div class="left">
+    <button id="playBtn"><img src="./assets/BigLogos/Name=Play, Filled=No.png" alt="alt"></button>
+    <button id="prevBtn"><img src="./assets/BigLogos/Name=Prev, Filled=No.png" alt=""></button>
+    <button id="nextBtn"><img src="./assets/BigLogos/Name=Next, Filled=No.png" alt=""></button>
+  </div>
+
+  <!-- CENTER -->
+  <div class="center">
+    <span id="currentTime">0:00</span>
+    <input type="range" id="progress" value="0" />
+    <span id="duration">0:00</span>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right">
+    <button id="muteBtn"><img src="./assets/logos/Property 1=Volume.png" alt=""></button>
+    <input type="range" id="volume" min="0" max="1" step="0.01" value="1"/>
+
+    <img src="./assets/images/cover_pank.png" class="cover"/>
+    <div class="track-info">
+      <div class="title" id="title">Get Lucky (feat. Pharrell)</div>
+      <div class="artist" id="artist">Daft Punk</div>
+    </div>
+  </div>
+</div>
+
+<audio id="audio" src="./assets/audio/Daft Punk ft.  Pharrell Williams - Get Lucky.mp3"></audio>
+</main>
+
+
+  </div>
+
+  <!-- =====================
+      MINI PLAYER (MOBILE)
+===================== -->
+<div class="mini-player">
+
+  <div class="mini-player-left">
+    <img src="./assets/images/cover_pank.png" alt="cover" />
+    <div class="mini-player-info">
+      <p class="mini-player-title">Get Lucky (feat. Pharrell)</p>
+      <p class="mini-player-artist">Daft Punk</p>
+    </div>
+  </div>
+
+  <div class="mini-player-right">
+    <button><img src="./assets/BigLogos/Name=Add to Playlist, Filled=No.png" alt="playlist"></button>
+    <button><img src="./assets/BigLogos/Name=Play Simple, Filled=No.png"></button>
+  </div>
+
+</div>
+
+
+<!-- =====================
+      MOBILE NAV
+===================== -->
+<nav class="mobile-nav">
+
+  <a href="index.html" class="mobile-nav-item ">
+    <img src="./assets/BigLogos/Name=Home, Filled=No.png" alt="home">
+    <span>Home</span>
+  </a>
+
+  <a href="discover.html" class="mobile-nav-item active">
+    <img src="./assets/BigLogos/Name=Discover, Filled=Yes.png" alt="discover">
+    <span>Discover</span>
+  </a>
+
+  <a href="search.html" class="mobile-nav-item">
+    <img src="./assets/BigLogos/Name=Search, Filled=No.png" alt="search">
+    <span>Search</span>
+  </a>
+
+  <a href="#" class="mobile-nav-item">
+    <img src="./assets/BigLogos/Name=Library, Filled=No.png" alt="">
+    <span>Library</span>
+  </a>
+
+  <a href="#" class="mobile-nav-item">
+    <img src="./assets/BigLogos/Name=User, Filled=No.png" alt="">
+    <span>Me</span>
+  </a>
+
+</nav>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

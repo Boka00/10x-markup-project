@@ -1,0 +1,59 @@
+@use '../abstracts/mixins' as *;
+@use '../abstracts/variables' as *;
+
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Desktop layout */
+@media (min-width: 1200px) {
+  .app {
+    display: grid;
+    grid-template-columns: $sidebar-width 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .main-wrapper {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+}
+
+.main-content {
+  padding: $space-5;
+  padding-bottom: $player-height + 20;
+}
+// ///////////////
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .header {
+    display: none;
+    padding: 0 $space-3;
+  }
+
+  .card {
+    min-width: 140px;
+  }
+
+  .player {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .player-right {
+    display: none;
+  }
+}
+@media (max-width: 1200px) {
+  .player {
+    display: none;
+  }
+}
